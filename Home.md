@@ -1,1 +1,1 @@
-Welcome to the Cloud wiki!
+<!-- Wiki content intentionally cleared -->
